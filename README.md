@@ -6,6 +6,10 @@
 [![On-Device Gemma 4](https://img.shields.io/badge/model-Gemma%204%20E2B%20(LM%20Studio)-purple)](https://ai.google.dev/gemma)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **Upcoming Sprint — Build with Gemini: Pune Metro Edition (Dec 5, 2026):**  
+> This repository holds our local-first PII detection, Verhoeff/PAN heuristics, and visual redaction engine foundation.  
+> During the 5 Dec live hackathon sprint, we will build and deploy **PrivacyGate for Gemini** on **Google Cloud Run**—integrating the **Gemini API (Google AI Studio)** for multimodal reasoning and privacy-safe AI workflows on top of masked text and redacted documents.
+
 **PrivacyGate** is a zero-cloud, local-first privacy guardrail that intercepts and sanitizes sensitive Personal Identifiable Information (PII) before it is shared with Cloud LLMs like ChatGPT. 
 
 Combining high-speed deterministic heuristics (PAN, Aadhaar Verhoeff checksums, Indian phone numbers, emails, bank accounts) with an on-device **Google Gemma 4 E2B** fallback model running in LM Studio, PrivacyGate provides strict exact-span masking, multi-page image/PDF OCR document review, interactive visual redaction, and an authenticated Chrome side-panel extension for direct ChatGPT composer injection and file attachment.
